@@ -1,0 +1,10 @@
+test,platform,compiler,time_seconds,peak_rss_mb
+cpu,Linux-x86_64,cc,0.028178,5.36
+memory,Linux-x86_64,cc,0.179757,382.90
+syscall,Linux-x86_64,cc,1.431716,382.90
+cpu,Linux-x86_64,gcc,0.030262,5.32
+memory,Linux-x86_64,gcc,0.185598,383.01
+syscall,Linux-x86_64,gcc,1.514007,383.01
+cpu,Linux-x86_64,clang,0.018967,5.36
+memory,Linux-x86_64,clang,0.365261,383.15
+syscall,Linux-x86_64,clang,1.573524,383.15
